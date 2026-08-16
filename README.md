@@ -5,7 +5,7 @@ This is a very small collection of software projects that I have
 contributed to, or in some cases, created.  Most of the software
 projects that match either of those descriptions were originally
 created before there was such a thing as GitHub (in some cases before
-Git itself), and so have not yet found there way here.
+Git itself), and so have not yet found their way here.
 
 The collection will grow, however, as I work on my own new or existing
 software projects (or new contributions to others') and integrate
